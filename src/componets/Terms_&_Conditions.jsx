@@ -35,7 +35,7 @@ function TermsAndConditions() {
         </h1>
 
         <p style={{ color: "#777", fontSize: "14px" }}>
-          Last updated: 12 December 2026
+          Last updated: 13 December 2026
         </p>
 
         <p>
@@ -325,14 +325,14 @@ function TermsAndConditions() {
         <h2 style={headingStyle}>12. Governing Law</h2>
 
         <p>
-          These Terms are subject to applicable consumer protection
-          and other mandatory laws.
+          These Terms are subject to applicable laws
+          and mandatory consumer protection requirements.
         </p>
 
         <p>
-          The governing-law and dispute-resolution provisions
-          must be completed by the legally responsible operator
-          after their applicable jurisdiction has been confirmed.
+          Nothing in these Terms limits any rights
+          or remedies that cannot legally be excluded
+          under applicable law.
         </p>
       </section>
 
