@@ -1,7 +1,8 @@
+
 import img from './img/animewault.png'
 import { Search, Heart } from "lucide-react";
 import SideBar from './sidebar';
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 import Fuse from 'fuse.js'
 import { useMemo, useState } from 'react';
 import { useContext } from 'react';
@@ -156,6 +157,72 @@ function Browse(props) {
                 </div>
 
             </div>
+
+            {/* Anime Vault Footer */}
+            <footer className="mt-12 w-full md:ml-[220px] md:w-[calc(100%_-_220px)] border-t border-[#25202F] bg-[#080808] px-6 py-8">
+
+                <div className="mx-auto max-w-6xl flex flex-col gap-6">
+
+                    <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-6">
+
+                        {/* Brand */}
+                        <div>
+                            <h2 className="text-white text-xl font-bold">
+                                Anime Vault
+                            </h2>
+
+                            <p className="text-gray-500 text-sm mt-2">
+                                Your destination for desktop wallpapers.
+                            </p>
+                        </div>
+
+                        {/* Legal and Support Links */}
+                        <nav
+                            aria-label="Legal and support links"
+                            className="flex flex-wrap gap-x-6 gap-y-3 text-sm"
+                        >
+                            <Link
+                                to="/terms"
+                                className="text-gray-400 hover:text-[#A855F7] transition-colors"
+                            >
+                                Terms & Conditions
+                            </Link>
+
+                            <Link
+                                to="/privacy"
+                                className="text-gray-400 hover:text-[#A855F7] transition-colors"
+                            >
+                                Privacy Policy
+                            </Link>
+
+                            <Link
+                                to="/refund-policy"
+                                className="text-gray-400 hover:text-[#A855F7] transition-colors"
+                            >
+                                Refund Policy
+                            </Link>
+
+                            <Link
+                                to="/contact"
+                                className="text-gray-400 hover:text-[#A855F7] transition-colors"
+                            >
+                                Contact Us
+                            </Link>
+                        </nav>
+
+                    </div>
+
+                    {/* Copyright */}
+                    <div className="border-t border-[#25202F] pt-5">
+                        <p className="text-gray-600 text-xs text-center">
+                            © {new Date().getFullYear()} Anime Vault. All rights reserved.
+                        </p>
+                    </div>
+
+                </div>
+
+            </footer>
+
             <SideBar />
         </div>
     );
