@@ -23,6 +23,10 @@ const ids = [...data.matchAll(/\bid\s*:\s*(\d+)/g)]
 const urls = [
     "/",
     "/social",
+    "/contact",
+    "/privacy",
+    "/refund-policy",
+    "/terms",
     ...ids.map(id => `/preview/${id}`)
 ];
 
