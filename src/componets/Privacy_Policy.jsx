@@ -68,7 +68,7 @@ function PrivacyPolicy() {
         </p>
 
         <p>
-          Anime Vault is operated by Saksham Kumar.
+          Anime Vault is operated by Shekhar Prasad.
         </p>
 
         <p>

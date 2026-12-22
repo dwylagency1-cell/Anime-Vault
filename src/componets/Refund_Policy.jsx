@@ -194,7 +194,7 @@ function RefundPolicy() {
 
         <p>
           <strong>Legal Name:</strong>{" "}
-          Saksham Kumar
+          Shekhar Prasad
         </p>
 
         <p>
