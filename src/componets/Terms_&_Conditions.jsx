@@ -58,7 +58,7 @@ function TermsAndConditions() {
         </p>
 
         <p>
-          Anime Vault is operated by Saksham Kumar.
+          Anime Vault is operated by Shekhar Prasad.
         </p>
 
         <p>
@@ -361,7 +361,7 @@ function TermsAndConditions() {
 
         <p>
           <strong>Legal Name:</strong>{" "}
-          Saksham Kumar
+          Shekhar Prasad
         </p>
       </section>
 
