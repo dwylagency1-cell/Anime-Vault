@@ -11,6 +11,7 @@ import ContactUs from "./componets/Contact_Us.jsx"
 import PrivacyPolicy from "./componets/Privacy_Policy.jsx"
 import RefundPolicy from "./componets/Refund_Policy.jsx"
 import TermsAndConditions from "./componets/Terms_&_Conditions.jsx"
+import Pricing from "./componets/Pricing.jsx"
 
 function App() {
   return (
@@ -25,6 +26,7 @@ function App() {
       <Route path="/privacy" element={<PrivacyPolicy />} />
       <Route path="/refund-policy" element={<RefundPolicy />} />
       <Route path="/terms" element={<TermsAndConditions />} />
+      <Route path="/pricing" element={<Pricing />} />
 
       <Route path="*" element={<NotFound />} />
     </Routes>
